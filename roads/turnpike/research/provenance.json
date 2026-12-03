@@ -1,0 +1,12 @@
+{
+  "retrieved": "2026-11-30",
+  "crs": "EPSG:3424",
+  "source": "NJDOT Roadway Network",
+  "service": "https://services.arcgis.com/HggmsDF7UJsNN1FK/arcgis/rest/services/NJDOT_Roadway_Network/FeatureServer/0",
+  "source_sha256": "c361f3806b0f010cdc7bb2ff51e02ad54bb62e675ce733ad1fb00d8ef31fd922",
+  "record_count": 182,
+  "vertex_count": 9705,
+  "group_count": 25,
+  "scope": "Selected complete source ramp/connection features in 25 browsing groups. Not every physical ramp or driving movement. Exit 6 mainline connection, northern toll barriers, service areas and unassigned branches are outside this selected-path edition. 16E and 17 are grouped as one interchange complex. County labels refer to the interchange browsing group, not every vertex of a cross-boundary connection.",
+  "geometry_policy": "All vertices of each selected feature are retained, north up. The UI uses translation and uniform scaling only. I-78 corridor context is an indexed contiguous excerpt; other corridor features are complete. Retrieval date does not establish the date every road was mapped or confirm current construction."
+}

@@ -1,0 +1,1276 @@
+[
+  {
+    "id": "1194",
+    "sri": "00000095__A200810",
+    "parent_milepost": 8.108,
+    "group": "7",
+    "source_name": "FR RAMP A100810 TO US 206 SB"
+  },
+  {
+    "id": "1195",
+    "sri": "00000095__A201500",
+    "parent_milepost": 15.008,
+    "group": "7A",
+    "source_name": "FR RAMP A101500 TO I 195 EB"
+  },
+  {
+    "id": "2986",
+    "sri": "00000078__A106390",
+    "parent_milepost": 63.91,
+    "group": "14B",
+    "source_name": "FR I 78 EB TO BAYVIEW AVE NB"
+  },
+  {
+    "id": "2988",
+    "sri": "00000078__A106460",
+    "parent_milepost": 64.61,
+    "group": "14C",
+    "source_name": "FR I 78 EB TO WILSON ST"
+  },
+  {
+    "id": "2990",
+    "sri": "00000078__A106520",
+    "parent_milepost": 65.21,
+    "group": "14C",
+    "source_name": "FR I 78 EB TO UNNAMED RD"
+  },
+  {
+    "id": "3012",
+    "sri": "00000078__A206390",
+    "parent_milepost": 63.91,
+    "group": "14B",
+    "source_name": "FR RAMP A106390 TO BAYVIEW AVE SB"
+  },
+  {
+    "id": "3022",
+    "sri": "00000078__A306390",
+    "parent_milepost": 63.91,
+    "group": "14B",
+    "source_name": "FR RAMP Y106390 TO RAMP A106390"
+  },
+  {
+    "id": "3038",
+    "sri": "00000095__A105030",
+    "parent_milepost": 50.308,
+    "group": "12",
+    "source_name": "FR NJ TURNPIKE NB TO CO 602 EB"
+  },
+  {
+    "id": "3044",
+    "sri": "00000095__A105590",
+    "parent_milepost": 55.908,
+    "group": "13A",
+    "source_name": "FR NJ TURNPIKE NB TO NJ 81 NB"
+  },
+  {
+    "id": "3046",
+    "sri": "00000095__A105900",
+    "parent_milepost": 59.008,
+    "group": "14",
+    "source_name": "FR NJ TRPK NB TO I 78 EB"
+  },
+  {
+    "id": "3048",
+    "sri": "00000095__A105930",
+    "parent_milepost": 59.308,
+    "group": "14",
+    "source_name": "FR NJ TRPK NB TO RAMP A305900"
+  },
+  {
+    "id": "3053",
+    "sri": "00000095__A106140",
+    "parent_milepost": 61.408,
+    "group": "15E",
+    "source_name": "FR NJ TURNPIKE NB TO DOREMUS AVE"
+  },
+  {
+    "id": "3055",
+    "sri": "00000095__A106510",
+    "parent_milepost": 65.108,
+    "group": "15X",
+    "source_name": "FR NJ TRPK NB TO RAMP X106540"
+  },
+  {
+    "id": "3084",
+    "sri": "00000078__B106430",
+    "parent_milepost": 64.31,
+    "group": "14B",
+    "source_name": "FR RAMP Y106390 TO I 78 EB"
+  },
+  {
+    "id": "3318",
+    "sri": "00000078__X106430",
+    "parent_milepost": 64.31,
+    "group": "14B",
+    "source_name": "FR I 78 WB TO RAMP A106390"
+  },
+  {
+    "id": "3407",
+    "sri": "00000078__Y106390",
+    "parent_milepost": 63.91,
+    "group": "14B",
+    "source_name": "FR BAYVIEW AVE NB TO I 78 WB"
+  },
+  {
+    "id": "3409",
+    "sri": "00000078__Y106460",
+    "parent_milepost": 64.61,
+    "group": "14C",
+    "source_name": "FR WILSON ST TO I 78 WB"
+  },
+  {
+    "id": "3410",
+    "sri": "00000078__Y106520",
+    "parent_milepost": 65.21,
+    "group": "14C",
+    "source_name": "FR CO 728 SB TO I 78 WB"
+  },
+  {
+    "id": "3435",
+    "sri": "00000078__Y206390",
+    "parent_milepost": 63.91,
+    "group": "14B",
+    "source_name": "FR BAYVIEW AVE SB TO RAMP Y106390"
+  },
+  {
+    "id": "3446",
+    "sri": "00000095__A100260",
+    "parent_milepost": 2.608,
+    "group": "6A",
+    "source_name": "FR NJ TURNPIKE NB TO RAMP X100270"
+  },
+  {
+    "id": "3450",
+    "sri": "00000095__A100810",
+    "parent_milepost": 8.108,
+    "group": "7",
+    "source_name": "FR NJ TURNPIKE NB TO US 206 NB"
+  },
+  {
+    "id": "3453",
+    "sri": "00000095__A101500",
+    "parent_milepost": 15.008,
+    "group": "7A",
+    "source_name": "FR NJ TURNPIKE NB TO I 195 WB"
+  },
+  {
+    "id": "3459",
+    "sri": "00000095__A104240",
+    "parent_milepost": 42.408,
+    "group": "10",
+    "source_name": "FR NJ TURNPIKE EXPRESS NB TO CO 514 WB"
+  },
+  {
+    "id": "3463",
+    "sri": "00000095__A304550",
+    "parent_milepost": 45.508,
+    "group": "11",
+    "source_name": "FR NJ TURNPIKE EXPRESS NB TO GARDEN STATE PKWY NB"
+  },
+  {
+    "id": "3466",
+    "sri": "00000095__A202810",
+    "parent_milepost": 28.108,
+    "group": "8A",
+    "source_name": "FR NJ TURNPIKE NB TO RAMP A102810"
+  },
+  {
+    "id": "3467",
+    "sri": "00000095__A203770",
+    "parent_milepost": 37.708,
+    "group": "9",
+    "source_name": "FR NJ TURNPIKE NB TO RAMP A103770"
+  },
+  {
+    "id": "3469",
+    "sri": "00000095__A204240",
+    "parent_milepost": 42.408,
+    "group": "10",
+    "source_name": "FR NJ TURNPIKE NB TO RAMP A104240"
+  },
+  {
+    "id": "3471",
+    "sri": "00000095__A204550",
+    "parent_milepost": 45.508,
+    "group": "11",
+    "source_name": "FR NJ TURNPIKE NB TO RAMP X104630"
+  },
+  {
+    "id": "3473",
+    "sri": "00000095__A205030",
+    "parent_milepost": 50.308,
+    "group": "12",
+    "source_name": "FR NJ TURNPIKE EXPRESS NB TO RAMP A105030"
+  },
+  {
+    "id": "3477",
+    "sri": "00000095__A205590",
+    "parent_milepost": 55.908,
+    "group": "13A",
+    "source_name": "FR NJ TURNPIKE EXPRESS NB TO RAMP A105590"
+  },
+  {
+    "id": "3479",
+    "sri": "00000095__A205900",
+    "parent_milepost": 59.008,
+    "group": "14",
+    "source_name": "FR RAMP A105900 TO RAMP A305900"
+  },
+  {
+    "id": "3487",
+    "sri": "00000095__A102810",
+    "parent_milepost": 28.108,
+    "group": "8A",
+    "source_name": "FR NJ TURNPIKE EXPRESS NB TO NJ 32 EB"
+  },
+  {
+    "id": "3489",
+    "sri": "00000095__A302810",
+    "parent_milepost": 28.108,
+    "group": "8A",
+    "source_name": "FR RAMP A102810 TO CO 535"
+  },
+  {
+    "id": "3491",
+    "sri": "00000095__A304240",
+    "parent_milepost": 42.408,
+    "group": "10",
+    "source_name": "FR RAMP A104240 TO NJ 440 EB"
+  },
+  {
+    "id": "3498",
+    "sri": "00000095__A404240",
+    "parent_milepost": 42.408,
+    "group": "10",
+    "source_name": "FR RAMP A104240 TO RAMP 00000440__Y200010"
+  },
+  {
+    "id": "3502",
+    "sri": "00000095__A405900",
+    "parent_milepost": 59.008,
+    "group": "14",
+    "source_name": "FR RAMP A305900 TO A105900"
+  },
+  {
+    "id": "3504",
+    "sri": "00000095__B100270",
+    "parent_milepost": 2.708,
+    "group": "6A",
+    "source_name": "FR RAMP Y100230 TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "3506",
+    "sri": "00000095__B100860",
+    "parent_milepost": 8.608,
+    "group": "7",
+    "source_name": "FR US 206 SB TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "3508",
+    "sri": "00000095__B101530",
+    "parent_milepost": 15.308,
+    "group": "7A",
+    "source_name": "FR RAMP Y101500 TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "3509",
+    "sri": "00000095__B102870",
+    "parent_milepost": 28.708,
+    "group": "8A",
+    "source_name": "FR RAMP Y102820 TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "3513",
+    "sri": "00000095__B103810",
+    "parent_milepost": 38.108,
+    "group": "9",
+    "source_name": "FR NJ 18 NB TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "3515",
+    "sri": "00000095__B104290",
+    "parent_milepost": 42.908,
+    "group": "10",
+    "source_name": "FR RAMP 00000440__X200060 TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "3517",
+    "sri": "00000095__B104620",
+    "parent_milepost": 46.208,
+    "group": "11",
+    "source_name": "FR RAMP Y104550 TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "3521",
+    "sri": "00000095__B105060",
+    "parent_milepost": 50.608,
+    "group": "12",
+    "source_name": "FR PETER J SICA TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "3523",
+    "sri": "00000095__B105460",
+    "parent_milepost": 54.608,
+    "group": "13",
+    "source_name": "FR RAMP B105470 TO NJ TURNPIKE EXPRESS NB"
+  },
+  {
+    "id": "3525",
+    "sri": "00000095__B105470",
+    "parent_milepost": 54.708,
+    "group": "13",
+    "source_name": "FR I 278 WB TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "3527",
+    "sri": "00000095__B105710",
+    "parent_milepost": 57.108,
+    "group": "13A",
+    "source_name": "FR NJ 81 SB TO NJ TURNPIKE EXPRESS NB"
+  },
+  {
+    "id": "3529",
+    "sri": "00000095__B106080",
+    "parent_milepost": 60.808,
+    "group": "14",
+    "source_name": "FR I 78 EB TO NJ TRPK NB"
+  },
+  {
+    "id": "3533",
+    "sri": "00000095__B106180",
+    "parent_milepost": 61.808,
+    "group": "15E",
+    "source_name": "FR DOREMUS AVE TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "3535",
+    "sri": "00000095__B106550",
+    "parent_milepost": 65.508,
+    "group": "15X",
+    "source_name": "FR RAMP Y106510 TO NJ TRPK NB"
+  },
+  {
+    "id": "3537",
+    "sri": "00000095__B106780",
+    "parent_milepost": 67.808,
+    "group": "16E\u201317",
+    "source_name": "FR NJ 495 WB TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "3550",
+    "sri": "00000095__B200860",
+    "parent_milepost": 8.608,
+    "group": "7",
+    "source_name": "FR US 206 NB TO RAMP B100860"
+  },
+  {
+    "id": "3552",
+    "sri": "00000095__B202870",
+    "parent_milepost": 28.708,
+    "group": "8A",
+    "source_name": "FR RAMP B102870 TO NJ TURNPIKE EXPRESS NB"
+  },
+  {
+    "id": "3556",
+    "sri": "00000095__B203810",
+    "parent_milepost": 38.108,
+    "group": "9",
+    "source_name": "FR NJ 18 SB TO RAMP B103810"
+  },
+  {
+    "id": "3558",
+    "sri": "00000095__B204290",
+    "parent_milepost": 42.908,
+    "group": "10",
+    "source_name": "FR RAMP B104290 TO NJ TURNPIKE EXPRESS SB"
+  },
+  {
+    "id": "3560",
+    "sri": "00000095__B204620",
+    "parent_milepost": 46.208,
+    "group": "11",
+    "source_name": "FR RAMP B104620 TO NJ TURNPIKE EXPRESS NB"
+  },
+  {
+    "id": "3564",
+    "sri": "00000095__B405060",
+    "parent_milepost": 50.608,
+    "group": "12",
+    "source_name": "FR RAMP B105060 TO NJ TURNPIKE EXPRESS NB"
+  },
+  {
+    "id": "3567",
+    "sri": "00000095__B205470",
+    "parent_milepost": 54.708,
+    "group": "13",
+    "source_name": "FR I 278 EB TO RAMP B105470"
+  },
+  {
+    "id": "3568",
+    "sri": "00000095__B205710",
+    "parent_milepost": 57.108,
+    "group": "13A",
+    "source_name": "FR RAMP B105710 TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "3570",
+    "sri": "00000095__B206080",
+    "parent_milepost": 60.808,
+    "group": "14",
+    "source_name": "FR I 78 WB TO RAMP B106080"
+  },
+  {
+    "id": "3572",
+    "sri": "00000095__B206180",
+    "parent_milepost": 61.808,
+    "group": "15E",
+    "source_name": "FR RAMP B106180 TO WESTERN TURNPIKE NB"
+  },
+  {
+    "id": "3574",
+    "sri": "00000095__B303810",
+    "parent_milepost": 38.108,
+    "group": "9",
+    "source_name": "FR RAMP B103810 TO NJ TURNPIKE EXPRESS NB"
+  },
+  {
+    "id": "3578",
+    "sri": "00000095__B304290",
+    "parent_milepost": 42.908,
+    "group": "10",
+    "source_name": "FR I 287 SB TO RAMP B104290"
+  },
+  {
+    "id": "3580",
+    "sri": "00000095__B305470",
+    "parent_milepost": 54.708,
+    "group": "13",
+    "source_name": "FR CO 616 TO RAMP B205470"
+  },
+  {
+    "id": "3581",
+    "sri": "00000095__B306080",
+    "parent_milepost": 60.808,
+    "group": "14",
+    "source_name": "FR RAMP B106080 TO NJ TRPK WESTERN NB"
+  },
+  {
+    "id": "3588",
+    "sri": "00000095__X100270",
+    "parent_milepost": 2.708,
+    "group": "6A",
+    "source_name": "FR NJ TURNPIKE SB TO US 130 SB"
+  },
+  {
+    "id": "3590",
+    "sri": "00000095__X100860",
+    "parent_milepost": 8.608,
+    "group": "7",
+    "source_name": "FR NJ TURNPIKE SB TO RAMP A100810"
+  },
+  {
+    "id": "3592",
+    "sri": "00000095__X101530",
+    "parent_milepost": 15.308,
+    "group": "7A",
+    "source_name": "FR NJ TURNPIKE TO RAMP A101500"
+  },
+  {
+    "id": "3596",
+    "sri": "00000095__X102870",
+    "parent_milepost": 28.708,
+    "group": "8A",
+    "source_name": "FR NJ TRUNPIKE SB TO RAMP A102810"
+  },
+  {
+    "id": "3603",
+    "sri": "00000095__X104630",
+    "parent_milepost": 46.308,
+    "group": "11",
+    "source_name": "FR NJ TURNPIKE SB TO GARDEN STATE PKWY SB"
+  },
+  {
+    "id": "3609",
+    "sri": "00000095__X105070",
+    "parent_milepost": 50.708,
+    "group": "12",
+    "source_name": "FR NJ TURNPIKE EXPRESS SB TO RAMP A105030"
+  },
+  {
+    "id": "3612",
+    "sri": "00000095__X105460",
+    "parent_milepost": 54.608,
+    "group": "13",
+    "source_name": "FR NJ TURNPIKE SB TO RAMP A105270"
+  },
+  {
+    "id": "3614",
+    "sri": "00000095__X105660",
+    "parent_milepost": 56.608,
+    "group": "13A",
+    "source_name": "FR NJ TURNPIKE SB TO NJ 81 NB"
+  },
+  {
+    "id": "3616",
+    "sri": "00000095__X106090",
+    "parent_milepost": 60.908,
+    "group": "14",
+    "source_name": "FR NJ TRPK SB TO I 78 WB"
+  },
+  {
+    "id": "3618",
+    "sri": "00000095__X106190",
+    "parent_milepost": 61.908,
+    "group": "15E",
+    "source_name": "FR NJ TURNPIKE SB TO RAMP A106140"
+  },
+  {
+    "id": "3619",
+    "sri": "00000095__X106540",
+    "parent_milepost": 65.408,
+    "group": "15X",
+    "source_name": "FR NJ TRPK SB TO SOUTH RD"
+  },
+  {
+    "id": "3621",
+    "sri": "00000095__X106800",
+    "parent_milepost": 68.008,
+    "group": "16E\u201317",
+    "source_name": "FR NJ TRUNPIKE SB NJ 495 EB"
+  },
+  {
+    "id": "3630",
+    "sri": "00000095__X200270",
+    "parent_milepost": 2.708,
+    "group": "6A",
+    "source_name": "FR RAMP X100270 TO US 130 NB"
+  },
+  {
+    "id": "3631",
+    "sri": "00000095__X202870",
+    "parent_milepost": 28.708,
+    "group": "8A",
+    "source_name": "FR NJ TURNPIKE EXPRESS SB TO RAMP A102810"
+  },
+  {
+    "id": "3634",
+    "sri": "00000095__X204630",
+    "parent_milepost": 46.308,
+    "group": "11",
+    "source_name": "FR NJ TURNPIKE EXPRESS SB TO RAMP X104630"
+  },
+  {
+    "id": "3635",
+    "sri": "00000095__X205070",
+    "parent_milepost": 50.708,
+    "group": "12",
+    "source_name": "FR NJ TURNPIKE SB TO RAMP X105070"
+  },
+  {
+    "id": "3636",
+    "sri": "00000095__X205460",
+    "parent_milepost": 54.608,
+    "group": "13",
+    "source_name": "FR NJ TURNPIKE EXPRESS SB TO RAMP X105460"
+  },
+  {
+    "id": "3637",
+    "sri": "00000095__X205660",
+    "parent_milepost": 56.608,
+    "group": "13A",
+    "source_name": "FR NJ TURNPIKE EXPRESS SB TO NJ 81 NB"
+  },
+  {
+    "id": "3638",
+    "sri": "00000095__X206090",
+    "parent_milepost": 60.908,
+    "group": "14",
+    "source_name": "FR RAMP X106090 TO I 78 EB"
+  },
+  {
+    "id": "3639",
+    "sri": "00000095__X206800",
+    "parent_milepost": 68.008,
+    "group": "16E\u201317",
+    "source_name": "FR RAMP X106800 TO RAMP 00000495__A100000"
+  },
+  {
+    "id": "3642",
+    "sri": "00000095__X304630",
+    "parent_milepost": 46.308,
+    "group": "11",
+    "source_name": "FR RAMP X104630 TO RAMP 00000444__X112980"
+  },
+  {
+    "id": "3646",
+    "sri": "00000095__Y100230",
+    "parent_milepost": 2.308,
+    "group": "6A",
+    "source_name": "FR US 130 SB TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "3648",
+    "sri": "00000095__Y100840",
+    "parent_milepost": 8.408,
+    "group": "7",
+    "source_name": "FR RAMP B100860 TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "4013",
+    "sri": "00000095__Y101500",
+    "parent_milepost": 15.008,
+    "group": "7A",
+    "source_name": "FR I 195 EB TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "4413",
+    "sri": "00000095__Y102820",
+    "parent_milepost": 28.208,
+    "group": "8A",
+    "source_name": "FR NJ 32 WB TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "4416",
+    "sri": "00000095__Y103770",
+    "parent_milepost": 37.708,
+    "group": "9",
+    "source_name": "FR RAMP B103810 TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "4815",
+    "sri": "00000095__Y104270",
+    "parent_milepost": 42.708,
+    "group": "10",
+    "source_name": "FR RAMP B104290 TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "4819",
+    "sri": "00000095__Y104550",
+    "parent_milepost": 45.508,
+    "group": "11",
+    "source_name": "FR RAMP 00000444__X112980 TO NJ TRPK EXPRESS SB"
+  },
+  {
+    "id": "4825",
+    "sri": "00000095__Y105050",
+    "parent_milepost": 50.508,
+    "group": "12",
+    "source_name": "FR RAMP B105060 TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "5053",
+    "sri": "00000700__Y203440",
+    "parent_milepost": 34.4,
+    "group": "4",
+    "source_name": "FR NJ 73 NB TO RAMP Y103440"
+  },
+  {
+    "id": "5054",
+    "sri": "00000700__Y204410",
+    "parent_milepost": 44.1,
+    "group": "5",
+    "source_name": "FR CR 541 EB TO RAMP Y104410"
+  },
+  {
+    "id": "5223",
+    "sri": "00000095__Y105600",
+    "parent_milepost": 56.008,
+    "group": "13A",
+    "source_name": "FR NJ 81 SB TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "5229",
+    "sri": "00000095__Y105850",
+    "parent_milepost": 58.508,
+    "group": "14",
+    "source_name": "FR RAMP B106080 TO NJ TRPK EXPRESS SB"
+  },
+  {
+    "id": "5233",
+    "sri": "00000095__Y106510",
+    "parent_milepost": 65.108,
+    "group": "15X",
+    "source_name": "FR SOUTH RD TO NJ TRPK SB"
+  },
+  {
+    "id": "5237",
+    "sri": "00000095__Y106700",
+    "parent_milepost": 67.008,
+    "group": "16E\u201317",
+    "source_name": "FR CO 653 TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "5257",
+    "sri": "00000095__Y200230",
+    "parent_milepost": 2.308,
+    "group": "6A",
+    "source_name": "FR US 130 NB TO RAMP Y100230"
+  },
+  {
+    "id": "5259",
+    "sri": "00000095__Y201500",
+    "parent_milepost": 15.008,
+    "group": "7A",
+    "source_name": "FR I 195 WB TO RAMP Y101500"
+  },
+  {
+    "id": "5261",
+    "sri": "00000095__Y202820",
+    "parent_milepost": 28.208,
+    "group": "8A",
+    "source_name": "FR NJ 32 EB TO RAMP Y102820"
+  },
+  {
+    "id": "5264",
+    "sri": "00000095__Y203770",
+    "parent_milepost": 37.708,
+    "group": "9",
+    "source_name": "FR RAMP Y103770 TO NJ TURNPIKE EXPRESS SB"
+  },
+  {
+    "id": "5266",
+    "sri": "00000095__Y204270",
+    "parent_milepost": 42.708,
+    "group": "10",
+    "source_name": "FR RAMP Y104270 TO NJ TURNPIKE EXPRESS SB"
+  },
+  {
+    "id": "5268",
+    "sri": "00000095__Y204550",
+    "parent_milepost": 45.508,
+    "group": "11",
+    "source_name": "FR RAMP Y104550 TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "5272",
+    "sri": "00000095__Y205050",
+    "parent_milepost": 50.508,
+    "group": "12",
+    "source_name": "FR RAMP Y105050 TO NJ TURNPIKE EXPRESS SB"
+  },
+  {
+    "id": "5276",
+    "sri": "00000095__Y205600",
+    "parent_milepost": 56.008,
+    "group": "13A",
+    "source_name": "FR RAMP Y105600 TO NJ TURNPIKE EXPRESS SB"
+  },
+  {
+    "id": "5278",
+    "sri": "00000095__Y205850",
+    "parent_milepost": 58.508,
+    "group": "14",
+    "source_name": "FR RAMP Y105850 TO NJ TRPK  SB"
+  },
+  {
+    "id": "5280",
+    "sri": "00000095__Y206700",
+    "parent_milepost": 67.008,
+    "group": "16E\u201317",
+    "source_name": "FR CO 653 NB TO RAMP Y106700"
+  },
+  {
+    "id": "5286",
+    "sri": "00000095__Y305850",
+    "parent_milepost": 58.508,
+    "group": "14",
+    "source_name": "FR I 78 TO RAMP Y105850"
+  },
+  {
+    "id": "5299",
+    "sri": "00000095W_A100290",
+    "parent_milepost": 2.9,
+    "group": "15W",
+    "source_name": "FR NJ WESTERN TURNPIKE NB TO I 280 WB"
+  },
+  {
+    "id": "5301",
+    "sri": "00000095W_A100680",
+    "parent_milepost": 6.8,
+    "group": "16W",
+    "source_name": "FR NJ WESTERN TRPK NB TO NJ 3 WB"
+  },
+  {
+    "id": "5311",
+    "sri": "00000095W_A200680",
+    "parent_milepost": 6.8,
+    "group": "16W",
+    "source_name": "FR RAMP A100680 TO MEADOWLANDS ROAD"
+  },
+  {
+    "id": "5313",
+    "sri": "00000095W_B100310",
+    "parent_milepost": 3.1,
+    "group": "15W",
+    "source_name": "FR I 280 EB TO NJ TURNPIKE WESTERLY ALIGNMENT"
+  },
+  {
+    "id": "5315",
+    "sri": "00000095W_B100710",
+    "parent_milepost": 7.1,
+    "group": "16W",
+    "source_name": "FR RAMP Y100690 TO NJ WESTERN TRPK NB"
+  },
+  {
+    "id": "5321",
+    "sri": "00000095W_B200310",
+    "parent_milepost": 3.1,
+    "group": "15W",
+    "source_name": "FR I 280 WB TO NJTPK WESTERN ALIGN. NB"
+  },
+  {
+    "id": "5326",
+    "sri": "00000095W_X100310",
+    "parent_milepost": 3.1,
+    "group": "15W",
+    "source_name": "FR NJ WESTERN TURNPIKE SB TO I 280 WB"
+  },
+  {
+    "id": "5328",
+    "sri": "00000095W_X100710",
+    "parent_milepost": 7.1,
+    "group": "16W",
+    "source_name": "FR NJ WESTERN TRPK SB TO RAMP A100680"
+  },
+  {
+    "id": "5341",
+    "sri": "00000095W_Y100290",
+    "parent_milepost": 2.9,
+    "group": "15W",
+    "source_name": "FR I 280 EB TO NJ WESTERN TURNPIKE SB"
+  },
+  {
+    "id": "5343",
+    "sri": "00000095W_Y100690",
+    "parent_milepost": 6.9,
+    "group": "16W",
+    "source_name": "FR MEADOWLANDS ROAD TO NJ WESTERN TRPK SB"
+  },
+  {
+    "id": "5347",
+    "sri": "00000095W_Y200690",
+    "parent_milepost": 6.9,
+    "group": "16W",
+    "source_name": "FR NJ 3 WB TO RAMP Y100690"
+  },
+  {
+    "id": "5349",
+    "sri": "00000095W_Y300690",
+    "parent_milepost": 6.9,
+    "group": "16W",
+    "source_name": "FR MEADOWLANDS ROAD TO RAMP Y200690"
+  },
+  {
+    "id": "7337",
+    "sri": "00000700__A101280",
+    "parent_milepost": 12.8,
+    "group": "2",
+    "source_name": "FR NEW JERSEY TURNPIKE NB TO RAMP X101290"
+  },
+  {
+    "id": "7341",
+    "sri": "00000700__A102590",
+    "parent_milepost": 25.9,
+    "group": "3",
+    "source_name": "FR NJ TURNPIKE NB TO NJ 168 NB"
+  },
+  {
+    "id": "7345",
+    "sri": "00000700__A103450",
+    "parent_milepost": 34.5,
+    "group": "4",
+    "source_name": "FR NJ TURNPIKE NB TO NJ 73 NB"
+  },
+  {
+    "id": "7355",
+    "sri": "00000700__A104400",
+    "parent_milepost": 44,
+    "group": "5",
+    "source_name": "FR NJ TURNPIKE NB TO CR 541"
+  },
+  {
+    "id": "7358",
+    "sri": "00000700__A202590",
+    "parent_milepost": 25.9,
+    "group": "3",
+    "source_name": "FR RAMP A102590 TO NJ 168 SB"
+  },
+  {
+    "id": "7362",
+    "sri": "00000700__A203450",
+    "parent_milepost": 34.5,
+    "group": "4",
+    "source_name": "FR RAMP A103450 TO NJ 73 SB"
+  },
+  {
+    "id": "7366",
+    "sri": "00000700__B100040",
+    "parent_milepost": 0.4,
+    "group": "1",
+    "source_name": "FR N HOOK RD TO NEW JERSEY TURNPIKE NB"
+  },
+  {
+    "id": "7370",
+    "sri": "00000700__B100100",
+    "parent_milepost": 1,
+    "group": "1",
+    "source_name": "FROM US 40 EB TO NEW JERSEY TURNPIKE NB"
+  },
+  {
+    "id": "7374",
+    "sri": "00000700__B101290",
+    "parent_milepost": 12.9,
+    "group": "2",
+    "source_name": "FR RAMP Y101260 TO NEW JERSEY TURNPIKE NB"
+  },
+  {
+    "id": "7378",
+    "sri": "00000700__B102620",
+    "parent_milepost": 26.2,
+    "group": "3",
+    "source_name": "FR RAMP Y102590 TO NJ TURPIKE NB"
+  },
+  {
+    "id": "7382",
+    "sri": "00000700__B103470",
+    "parent_milepost": 34.7,
+    "group": "4",
+    "source_name": "FR RAMP Y103440 TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "7390",
+    "sri": "00000700__B104440",
+    "parent_milepost": 44.4,
+    "group": "5",
+    "source_name": "FR RAMP Y104410 TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "7398",
+    "sri": "00000700__X100100",
+    "parent_milepost": 1,
+    "group": "1",
+    "source_name": "FR NEW JERSEY TURNPIKE SB TO NJ 140 WB"
+  },
+  {
+    "id": "7402",
+    "sri": "00000700__X101290",
+    "parent_milepost": 12.9,
+    "group": "2",
+    "source_name": "FR NEW JERSEY TURNPIKE SB TO US 322 WB"
+  },
+  {
+    "id": "7405",
+    "sri": "00000700__X102630",
+    "parent_milepost": 26.3,
+    "group": "3",
+    "source_name": "FR NJ TURNPIKE SB TO RAMP A102590"
+  },
+  {
+    "id": "7413",
+    "sri": "00000700__X103470",
+    "parent_milepost": 34.7,
+    "group": "4",
+    "source_name": "FR NJ TURNPIKE SB TO RAMP A103450"
+  },
+  {
+    "id": "7417",
+    "sri": "00000700__X104440",
+    "parent_milepost": 44.4,
+    "group": "5",
+    "source_name": "FR NJ TURNPIKE SB TO RAMP A104400"
+  },
+  {
+    "id": "7421",
+    "sri": "00000700__X201290",
+    "parent_milepost": 12.9,
+    "group": "2",
+    "source_name": "FR RAMP X101290 TO US 322 EB"
+  },
+  {
+    "id": "7426",
+    "sri": "00000700__Y100050",
+    "parent_milepost": 0.5,
+    "group": "1",
+    "source_name": "FR I-295 NB to NEW JERSEY TURNPIKE SB"
+  },
+  {
+    "id": "7429",
+    "sri": "00000700__Y100090",
+    "parent_milepost": 0.9,
+    "group": "1",
+    "source_name": "FR NJ 140 WB TO NEW JERSEY TURNPIKE SB"
+  },
+  {
+    "id": "7433",
+    "sri": "00000700__Y101260",
+    "parent_milepost": 12.6,
+    "group": "2",
+    "source_name": "FR US 322 EB TO NEW JERSEY TURNPIKE SB"
+  },
+  {
+    "id": "7437",
+    "sri": "00000700__Y102590",
+    "parent_milepost": 25.9,
+    "group": "3",
+    "source_name": "FR NJ 168 SB TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "7445",
+    "sri": "00000700__Y103440",
+    "parent_milepost": 34.4,
+    "group": "4",
+    "source_name": "FR NJ 73 SB TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "7449",
+    "sri": "00000700__Y104410",
+    "parent_milepost": 44.1,
+    "group": "5",
+    "source_name": "FR CR 541 WB TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "7453",
+    "sri": "00000700__Y202590",
+    "parent_milepost": 25.9,
+    "group": "3",
+    "source_name": "FR NJ 168 NB TO RAMP Y102590"
+  },
+  {
+    "id": "100398",
+    "sri": "00000095__B406080",
+    "parent_milepost": 60.808,
+    "group": "14",
+    "source_name": "FR RAMP B206080 to RAMP X106090"
+  },
+  {
+    "id": "100401",
+    "sri": "00000095__A305900",
+    "parent_milepost": 59.008,
+    "group": "14",
+    "source_name": "FR NJ TRPK EXPRESS NB TO RAMP 00000078__X105840"
+  },
+  {
+    "id": "100405",
+    "sri": "00000095__A103770",
+    "parent_milepost": 37.708,
+    "group": "9",
+    "source_name": "FR NJ TPK EXPRESS NB TO RAMP 00000095__X103850"
+  },
+  {
+    "id": "100612",
+    "sri": "00000095__A305030",
+    "parent_milepost": 50.308,
+    "group": "12",
+    "source_name": "FROM RAMP A105030 TO PETER J SICA"
+  },
+  {
+    "id": "101728",
+    "sri": "00000095__Y302820",
+    "parent_milepost": 28.208,
+    "group": "8A",
+    "source_name": "FR RAMP Y102820 TO NJ TURNPIKE EXPRESS SB"
+  },
+  {
+    "id": "102810",
+    "sri": "00000095__B305060",
+    "parent_milepost": 50.608,
+    "group": "12",
+    "source_name": "FR CO 602 WB TO RAMP B205060"
+  },
+  {
+    "id": "102812",
+    "sri": "00000095__B205060",
+    "parent_milepost": 50.608,
+    "group": "12",
+    "source_name": "FR CO 602 EB TO RAMP B105060"
+  },
+  {
+    "id": "102815",
+    "sri": "00000095__A405030",
+    "parent_milepost": 50.308,
+    "group": "12",
+    "source_name": "FR RAMP A105030 TO CO 602 WB"
+  },
+  {
+    "id": "103735",
+    "sri": "00000078__X206200",
+    "parent_milepost": 62.01,
+    "group": "14A",
+    "source_name": "FR RAMP X106200 TO AVENUE E"
+  },
+  {
+    "id": "103778",
+    "sri": "00000095__X200860",
+    "parent_milepost": 8.608,
+    "group": "7",
+    "source_name": "FR NJ TURNPIKE SB TO RAMP A100810"
+  },
+  {
+    "id": "103779",
+    "sri": "00000095__Y200840",
+    "parent_milepost": 8.408,
+    "group": "7",
+    "source_name": "FR RAMP Y100840 TO NJ TURNPIKE SB"
+  },
+  {
+    "id": "103780",
+    "sri": "00000095__A300810",
+    "parent_milepost": 8.108,
+    "group": "7",
+    "source_name": "FR NJ TURNPIKE NB TO RAMP A100810"
+  },
+  {
+    "id": "103781",
+    "sri": "00000095__B300860",
+    "parent_milepost": 8.608,
+    "group": "7",
+    "source_name": "FR RAMP B100860 TO NJ TURNPIKE NB"
+  },
+  {
+    "id": "103899",
+    "sri": "00000095__A104550",
+    "parent_milepost": 45.508,
+    "group": "11",
+    "source_name": "FR NJ TURNPIKE EXPRESS NB TO GARDEN STATE PKWY NB"
+  },
+  {
+    "id": "104309",
+    "sri": "00000095__Y301500",
+    "parent_milepost": 15.008,
+    "group": "7A",
+    "source_name": "FROM RAMP Y101500 TO NJ TURNPIKE EXPRESS SB"
+  },
+  {
+    "id": "104312",
+    "sri": "00000095__A301500",
+    "parent_milepost": 15.008,
+    "group": "7A",
+    "source_name": "FR NJ TURNPIKE EXPRESS NB TO RAMP A101500"
+  },
+  {
+    "id": "104314",
+    "sri": "00000095__B201530",
+    "parent_milepost": 15.308,
+    "group": "7A",
+    "source_name": "FR RAMP B101530 TO NJ TURNPIKE EXPRESS NB"
+  },
+  {
+    "id": "104319",
+    "sri": "00000095__X201530",
+    "parent_milepost": 15.308,
+    "group": "7A",
+    "source_name": "FR NJ TURNPIKE EXPRESS SB TO RAMP X101530"
+  },
+  {
+    "id": "104405",
+    "sri": "00000095__Y202200",
+    "parent_milepost": 22.008,
+    "group": "8",
+    "source_name": "FR RAMP Y102200 TO NJ TPK SB EXPRESS"
+  },
+  {
+    "id": "104408",
+    "sri": "00000095__Y102200",
+    "parent_milepost": 22.008,
+    "group": "8",
+    "source_name": "FR RAMP B102240 TO NJ TPK SB"
+  },
+  {
+    "id": "104411",
+    "sri": "00000095__X102240",
+    "parent_milepost": 22.408,
+    "group": "8",
+    "source_name": "FR NJ TPK WB TO RAMP A202190"
+  },
+  {
+    "id": "104414",
+    "sri": "00000095__X202240",
+    "parent_milepost": 22.408,
+    "group": "8",
+    "source_name": "FR NJ TPK SB EXPRESS TO RAMP X102240"
+  },
+  {
+    "id": "104418",
+    "sri": "00000095__B202240",
+    "parent_milepost": 22.408,
+    "group": "8",
+    "source_name": "FR RAMP B102240 TO NJ TPK NB EXPRESS"
+  },
+  {
+    "id": "104421",
+    "sri": "00000095__B102240",
+    "parent_milepost": 22.408,
+    "group": "8",
+    "source_name": "FR NJ 133 EB TO NJ TPK NB"
+  },
+  {
+    "id": "104425",
+    "sri": "00000095__A102200",
+    "parent_milepost": 22.008,
+    "group": "8",
+    "source_name": "FR NJ TPK NB TO NJ 133 WB"
+  },
+  {
+    "id": "104429",
+    "sri": "00000095__A202200",
+    "parent_milepost": 22.008,
+    "group": "8",
+    "source_name": "FR NJ TPK NB EXPRESS TO RAMP A102200"
+  },
+  {
+    "id": "105766",
+    "sri": "00000078__A106180",
+    "parent_milepost": 61.81,
+    "group": "14A",
+    "source_name": "FR I 78 EB TO RAMP X106200"
+  },
+  {
+    "id": "105767",
+    "sri": "00000078__B106220",
+    "parent_milepost": 62.21,
+    "group": "14A",
+    "source_name": "FR Y106170 TO I 78 EB"
+  },
+  {
+    "id": "105768",
+    "sri": "00000078__X106200",
+    "parent_milepost": 62.01,
+    "group": "14A",
+    "source_name": "FR I 78 WB TO PULASKI ST"
+  },
+  {
+    "id": "105769",
+    "sri": "00000078__Y106170",
+    "parent_milepost": 61.71,
+    "group": "14A",
+    "source_name": "FR NJ 440 NB TO I 78 WB"
+  },
+  {
+    "id": "105776",
+    "sri": "00000078__Y306170",
+    "parent_milepost": 61.71,
+    "group": "14A",
+    "source_name": "FR AVENUE E TO RAMP Y106170"
+  },
+  {
+    "id": "105777",
+    "sri": "00000078__Y206170",
+    "parent_milepost": 61.71,
+    "group": "14A",
+    "source_name": "FR AVENUE E TO RAMP Y106170"
+  },
+  {
+    "id": "105778",
+    "sri": "00000078__X306200",
+    "parent_milepost": 62.01,
+    "group": "14A",
+    "source_name": "FR RAMP X106200 TO AVENUE E"
+  },
+  {
+    "id": "105780",
+    "sri": "00000078__X406200",
+    "parent_milepost": 62,
+    "group": "14A",
+    "source_name": "FR RAMP X106200 TO PULASKI ST"
+  }
+]
