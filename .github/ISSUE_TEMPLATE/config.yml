@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
   - name: Report a security vulnerability privately
-    url: https://github.com/sanchezbrent/turnpike-unfolded/security/policy
+    url: https://github.com/sanchezbrent/unfolded/security/policy
     about: Read the private reporting instructions before sharing vulnerability details.
