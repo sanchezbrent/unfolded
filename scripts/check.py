@@ -10,6 +10,7 @@ node = os.environ.get('NODE_BIN') or shutil.which('node')
 assert node, 'Node.js is required for the retained reader checks.'
 os.environ['PATH'] = str(Path(node).parent)+os.pathsep+os.environ.get('PATH','')
 os.environ['NODE_BIN'] = node
+subprocess.run([node, str(ROOT/'scripts/test_exit_filters.js')], check=True)
 for road in ('parkway', 'turnpike'):
     subprocess.run([sys.executable, str(ROOT/'roads'/road/'scripts/check.py')], check=True)
     page = ROOT/'roads'/road/('index.html' if road=='parkway' else 'dist/index.html')

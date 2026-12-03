@@ -11,7 +11,10 @@
       "unfold",
       "select Northbound exit",
       "open/close adoption desk",
-      "return to overview"
+      "return to overview",
+      "gallery: select Exit 135",
+      "compare two drawings",
+      "Top 10s"
     ],
     "turnpike": [
       "find Exit 15X",
@@ -38,7 +41,8 @@
     "Shared road navigation, with current-page state",
     "At 360px and below, adoption controls use two rows",
     "44px adoption close target",
-    "44px secondary footer and history-source link targets"
+    "44px secondary footer and history-source link targets",
+    "Selecting a specific exit in the gallery uses all drawings, avoiding a false empty result from the handpicked subset"
   ],
   "limits": [
     "Native phone browsers and real device performance remain untested",

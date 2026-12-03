@@ -505,7 +505,7 @@ function drawAtlas() {
   atlasGridH=Math.max(300,offset);atlasH=state.morph>.5?atlasGridH:baseH;svg.setAttribute('viewBox',`0 0 ${atlasW} ${atlasH}`);svg.style.height=`${atlasH}px`;
   append(svg,'title',{},'Garden State Parkway ramp shape collection');append(svg,'desc',{},'Original source geometry. Number, Parkway direction, ramp type and connecting road are shown for each shape. Tab to inspect a ramp or add it to the comparison.');
   $('atlasEmpty').hidden=atlasList.length>0;svg.hidden=!atlasList.length;
-  $('atlasCount').textContent=`${atlasList.length} ${atlasList.length===1?'drawing':'drawings'} · ${new Set(atlasList.map(r=>r.group)).size} exit areas`;$('atlasCount').dataset.count=atlasList.length;
+  $('atlasCount').textContent=`${atlasList.length} ${atlasList.length===1?'drawing':'drawings'} · ${new Set(atlasList.map(r=>r.group)).size} ${new Set(atlasList.map(r=>r.group)).size===1?'exit area':'exit areas'}`;$('atlasCount').dataset.count=atlasList.length;
   document.querySelectorAll('[data-collection]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.collection===state.collection)));
   $('unfoldButton').disabled=!atlasList.length;$('saveAtlas').disabled=!atlasList.length;
   if(!atlasList.length){$('atlasViewLabel').textContent='No drawings match. Try changing a filter.';return;}
@@ -660,7 +660,7 @@ function init() {
   document.addEventListener('pointerdown',e=>{if(!e.target.closest('.search-shell'))closeSearch();});$('exitSearch').addEventListener('blur',()=>{clearTimeout(searchCloseTimer);searchCloseTimer=setTimeout(()=>{if(!document.activeElement?.closest('.search-shell'))closeSearch();},120);});
   document.querySelectorAll('[data-view]').forEach(b=>b.addEventListener('click',()=>{state.view=b.dataset.view;drawMain();}));
   document.querySelectorAll('[data-collection]').forEach(b=>b.addEventListener('click',()=>{state.collection=b.dataset.collection;drawAtlas();}));
-  $('filterGroup').addEventListener('change',()=>{const g=$('filterGroup').value;state.filters.group=g;if(g)setGroup(g,{drawAtlas:false});refreshSharedControls();drawAtlas();});
+  $('filterGroup').addEventListener('change',()=>{const g=$('filterGroup').value;state.filters.group=g;if(g){state.collection='all';setGroup(g,{drawAtlas:false});}refreshSharedControls();drawAtlas();});
   $('filterDirection').addEventListener('change',()=>{state.filters.direction=$('filterDirection').value;drawAtlas();});$('filterKind').addEventListener('change',()=>{state.filters.kind=$('filterKind').value;drawAtlas();});
   $('resetFilters').addEventListener('click',resetFilters);$('unfoldButton').addEventListener('click',()=>setMorph(state.morphAnimation?1-state.morphAnimation.to:state.morph>.5?0:1));
   $('clearBranch').addEventListener('click',()=>{if(state.selected)selectBranch(state.selected);});$('focusBranch').addEventListener('click',()=>{if(state.selected){state.focus=!state.focus;drawMain();}});$('inspectSelected').addEventListener('click',()=>{if(state.selected)openDetail(state.selected,DATA.groups[state.group].fids);});
