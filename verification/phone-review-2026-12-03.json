@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-03",
+  "review_type": "Browser viewport review, not a physical-device or participant study",
+  "widths_css_px": [
+    320,
+    390
+  ],
+  "phone_flows": {
+    "parkway": [
+      "find Exit 135",
+      "unfold",
+      "select Northbound exit",
+      "open/close adoption desk",
+      "return to overview"
+    ],
+    "turnpike": [
+      "find Exit 15X",
+      "unfold",
+      "select Northbound exit",
+      "open/close adoption desk",
+      "dark theme"
+    ]
+  },
+  "observed": {
+    "horizontal_overflow": false,
+    "switcher_touch_targets": "44px minimum height",
+    "narrow_adoption_control_before": {
+      "button_client_width": 82,
+      "button_scroll_width": 95
+    },
+    "narrow_adoption_control_after": {
+      "button_client_width": 258,
+      "button_scroll_width": 258,
+      "height": 44
+    }
+  },
+  "fixes": [
+    "Shared road navigation, with current-page state",
+    "At 360px and below, adoption controls use two rows",
+    "44px adoption close target",
+    "44px secondary footer and history-source link targets"
+  ],
+  "limits": [
+    "Native phone browsers and real device performance remain untested",
+    "Native sharing sheet did not return in the in-app browser; no message was sent",
+    "Large self-contained readers retain all data for offline use; no network-speed claim is made"
+  ]
+}

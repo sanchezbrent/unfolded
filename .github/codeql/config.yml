@@ -1,0 +1,9 @@
+name: Active reader source and generated applications
+paths:
+  - shared
+  - source
+  - roads/parkway/source
+  - roads/parkway/index.html
+  - roads/parkway/previews
+  - roads/turnpike/source
+  - roads/turnpike/dist
