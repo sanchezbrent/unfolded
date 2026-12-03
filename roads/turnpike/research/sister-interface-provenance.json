@@ -1,0 +1,21 @@
+{
+  "source_repository": "https://github.com/sanchezbrent/parkway-unfolded",
+  "source_commit": "dbfe15f22ccc8369511cba736531921595a473cf",
+  "source_file_sha256": {
+    "template.html": "38d71de6bb0014aeec5d5d3739ad12cce00620c2c9a3aed265ae33eebf1b8043",
+    "toll_styles.css": "a894126c444572acacf0f050c80cf28a948304c8b5949bb8631e5440a6f8ac84",
+    "unified_styles.css": "53b8956924a32985d70d96cc77e9b5a3308d9743363dbd30c53b4bed7125ca0e",
+    "editorial_styles.css": "0f18159422c73a65b87e0919ee9960f979c0c265952c744e40698345aaebeee0",
+    "visual_styles.css": "38608d41e4557d0e2dbd25805235411129c86b3c45e6f9ca733778560b7219cb",
+    "adoption_styles.css": "a0cef577cbe8f3919b8e8222037927ce9d98c77b45daadbe1a82f057d083dfa0",
+    "simple_styles.css": "3117894c7ced8fdf91d9e02cfc8938ba2c1a424d17b43cdd06306ae015dda240",
+    "superlatives_module.js": "619026af080eff5d7069a57fe0305bad5349a82fc4336cc0155f83e1563bd894",
+    "unified_controls.js": "da7b3a5c7e49f61a984911ca94941437b351d7c862a7eb3e7aa9165eabdca10d",
+    "editorial_module.js": "6acb41fa9064d6ff1098568b5a5cf4a16e7895ff0ffd8bffcfd67b7c73f5a0e9",
+    "visual_module.js": "78aa9397d9cb48ae34c022ef607bd09d22fe32ca136b825993b3e955712e70cf",
+    "portrait_module.js": "e8cc360dae926eea26752711d4fc77ccd72211d78c2b443f6471bf4dc8f44fe1",
+    "adoption_module.js": "f8b757349b477454a698705d1c9127f79ce1e8b4a548f3fc8cb2b0a1f9ba87dd",
+    "simple_module.js": "a95ab1c520fb37507ee4d079108412f72a0df011de891f77da25bfeb2959c866"
+  },
+  "adaptation": "User-authorized sister interface reuse. Turnpike names, verified geometry, dates and scope replace Parkway content. No Parkway traffic or toll figures are imported."
+}

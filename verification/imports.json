@@ -1,0 +1,14 @@
+{
+  "parkway": {
+    "repository": "https://github.com/sanchezbrent/parkway-unfolded",
+    "imported_main": "a0032da9d799cab31f0b803fa2a21dc3a07533b6",
+    "prefix": "roads/parkway/",
+    "method": "subtree merge, with original commit ancestry retained"
+  },
+  "turnpike": {
+    "repository": "https://github.com/sanchezbrent/turnpike-unfolded",
+    "imported_main": "8481e9bf6af571be67006bb310c1d78ff53f9083",
+    "prefix": "roads/turnpike/",
+    "method": "subtree merge, with original commit ancestry retained"
+  }
+}

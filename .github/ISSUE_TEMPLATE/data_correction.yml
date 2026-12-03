@@ -1,0 +1,27 @@
+name: Data correction
+description: Report an apparent issue with a shape, exit name or comparison.
+body:
+  - type: dropdown
+    id: road
+    attributes:
+      label: Which road?
+      options:
+        - Parkway
+        - Turnpike
+        - Both
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should change?
+      description: Include the exit, movement, view and relevant source date.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Supporting source
+      description: Link the official record or explain the evidence and its date.
+    validations:
+      required: true

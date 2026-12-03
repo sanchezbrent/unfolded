@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-01",
+  "reference": "https://sanchezbrent.github.io/parkway-unfolded/",
+  "interface_source_commit": "dbfe15f22ccc8369511cba736531921595a473cf",
+  "scope": "Shared Parkway reader modules adapted to verified Turnpike data",
+  "checks": [
+    "all 182 complete source features and all 9705 vertices unchanged",
+    "all 25 exit grids fit phone and desktop widths",
+    "all transition positions north up and uniformly scaled",
+    "all 182 portrait geometries preserve every vertex",
+    "opening demo stops offscreen and respects reduced motion",
+    "numbered and lettered exit searches",
+    "shared county filters in map, gallery and rankings",
+    "two-ramp comparison and SVG download",
+    "adoption persistence and release",
+    "phone light/dark themes and keyboard dialog dismissal",
+    "valid decoded browser-downloaded 1080x1350 PNG portrait",
+    "CSS matches Parkway for body palette, font, title size/weight/spacing and demo surface/radius",
+    "no page-wide horizontal overflow at 320, 390 and 1280 px",
+    "no browser warnings or errors",
+    "1100 px desktop review with no horizontal overflow"
+  ],
+  "data_limits": [
+    "selected paths rather than all physical ramps or movements",
+    "three existing shape ranking categories",
+    "traffic and toll controls unavailable pending verified sources"
+  ],
+  "preview_asset": {
+    "path": "assets/branding/turnpike-unfolded-preview.jpg",
+    "old_sha256": "e874cf320b1ac96b58c12f3c1e42be627ce0195afa5056b528e37997da3c380e",
+    "new_sha256": "d3b366566e36a962dc89ff6172955fb56ea3b33e1f0f109b247f209cb624245e"
+  }
+}

@@ -1,0 +1,15 @@
+TURNPIKE UNFOLDED — EDITORIAL CONVENTIONS
+
+Audience: everyday New Jersey drivers. Use exits, ramps, connecting roads,
+drawings, bends and curves. Explain each comparison beside its number. Keep
+formulas and source IDs in optional notes and inspectable research files.
+
+A drawing may show a fork or branch of a shared road. Do not turn drawing
+counts into a full physical-ramp inventory. Preserve source dates and scope.
+Shape comparisons are not engineering or safety findings. Do not invent a
+reason for a road’s design without reliable evidence.
+
+Turnpike and Parkway are sister pages. Match Parkway’s layout, controls,
+navigation, interactions, typography, flat surfaces and themes closely.
+Preserve Turnpike-specific road data and uncertainty. Use original geometry,
+north up and uniformly scaled. Nicknames and adoption papers are pretend.
