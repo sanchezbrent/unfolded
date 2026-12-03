@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+_site/
+/previews/
+.venv/
+node_modules/
+*.encoding.log
+.env
+.env.*
+!.env.example
