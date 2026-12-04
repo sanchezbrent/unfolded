@@ -13,3 +13,7 @@ Turnpike and Parkway are sister pages. Match Parkway’s layout, controls,
 navigation, interactions, typography, flat surfaces and themes closely.
 Preserve Turnpike-specific road data and uncertainty. Use original geometry,
 north up and uniformly scaled. Nicknames and adoption papers are pretend.
+
+Use direct, concise headings that name the task or content. Omit redundant
+headings. Avoid slogans and dramatic lead-ins such as “Every exit has a shape”
+or “The road, up close.” The page title and search label already orient readers.

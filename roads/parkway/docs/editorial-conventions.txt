@@ -26,3 +26,7 @@ Visual convention, October 23, 2026: flat white/charcoal surfaces, Arial/Helveti
 14 px minimum supporting UI type, neutral selected controls, meaningful road/data
 colors, no decorative card stripes, shadows, gradients, blur, or reveal effects.
 Top 10s keeps its trophy icon and gold emphasis. Preserve the actual road geometry.
+
+Use direct, concise headings that name the task or content. Omit redundant
+headings. Avoid slogans and dramatic lead-ins such as “Every exit has a shape”
+or “The road, up close.” The page title and search label already orient readers.
