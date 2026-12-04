@@ -900,7 +900,7 @@ function refreshOverviewCountyPreview(){
 function drawOverview(){
  if(state.workspace!=='overview')return;
  const c=countyById.get(state.section),gs=scopedGroups(),rs=records.filter(r=>gs.includes(r.group));
- $('overviewTitle').textContent=c?c.label:'The Parkway, up close';
+ $('overviewTitle').textContent=c?c.label:'Parkway map';
  $('overviewMeta').textContent=c?'Choose an exit to explore its ramps and connecting roads.':'Start with a county or search for your exit. Open Ramp shapes to pull the roads off the map.';
  $('overviewBack').hidden=!c;$('overviewDirectoryTitle').textContent=c?'Choose an interchange':'Browse by county';
  $('overviewDirectoryNote').textContent=c?'Choose an exit to see its ramps.':'North to south, with a sample ramp from each county.';

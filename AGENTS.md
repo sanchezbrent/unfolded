@@ -12,6 +12,8 @@ road pages. The small root page only lets readers choose a road.
   Python 3 and Node.js. Both readers remain self-contained and work offline.
 - Preserve all retained data, original vertices, north-up orientation, source
   dates, coverage limits, and separate browser-local adoption storage.
+- Use direct, concise task labels. Avoid slogans and dramatic lead-ins; omit
+  headings that repeat the page title or nearby control labels.
 - Review phone layouts at 320px and 390px as well as desktop and both themes.
 - Preserve the legacy page redirects and their complete query/fragment.
 - Use focused branches and pull requests. Keep both imported repository
