@@ -13,7 +13,7 @@ as possible while using the Turnpike’s verified road data.
 - Preserve north-up orientation, every vertex and uniform scaling. Do not
   rotate, smooth, invent bends or generate road geometry.
 - Use plain public language. Keep source IDs and formulas in optional notes.
-- Preserve the full-corridor opening view, county browsing, gold Top 10s,
+- Preserve the full-corridor opening view, county browsing, gold Top 5s,
   consistent themes and browser-local adoption behavior.
 - A selected drawing is not necessarily a complete physical ramp or movement.
   Preserve dates, coverage and uncertainty. New traffic/toll layers require

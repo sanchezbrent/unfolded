@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-14 — Traffic, trip tolls and Top 5s
+
+- Add 2024 FHWA daily traffic estimates for 120 of 182 selected drawings;
+  retain 62 unavailable counts and separate mainline reference lines.
+- Add NJTA’s 2026 trip fares for eight vehicle classes, with entry/exit
+  selection, separate barrier charges, source links and CSV downloads.
+- Preserve blanks in official toll tables and pin all retained layer sources.
+- Show five results per Turnpike ranking, including Busiest and Quietest.
+- Keep all 182 drawings, 9,705 vertices and 25 groups unchanged.
+
 ## 2026-12-01 — Shared sister interface
 
 - Adapt Parkway’s current reader modules and styles for the Turnpike.

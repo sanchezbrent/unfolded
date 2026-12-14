@@ -3,7 +3,7 @@ import hashlib, json, math, re, subprocess, os, shutil, tempfile
 from pathlib import Path
 
 root=Path(__file__).resolve().parents[1]
-tracked_build_files=['dist/index.html','dist/data.json','data/study-data.json','data/county-data.json','data/superlatives-data.json','data/traffic-data.json','research/group-crosswalk.json','research/provenance.json']
+tracked_build_files=['dist/index.html','dist/data.json','data/study-data.json','data/county-data.json','data/superlatives-data.json','data/traffic-data.json','data/toll-data.json','research/group-crosswalk.json','research/provenance.json']
 expected={name:(root/name).read_bytes() for name in tracked_build_files}
 subprocess.run([__import__('sys').executable,str(root/'source/build.py')],check=True)
 changed=[name for name,content in expected.items() if (root/name).read_bytes()!=content]
@@ -40,7 +40,7 @@ study=json.loads((root/'data/study-data.json').read_text())
 assert {str(r['fid']) for r in study['records']}==ids
 for r in study['records']:
  assert r['source_xy']==source[str(r['fid'])]['geometry']['paths'][0], 'Shared reader altered source coordinates'
-for key,name in [('study-data','study-data.json'),('county-data','county-data.json'),('superlatives-data','superlatives-data.json'),('traffic-data','traffic-data.json')]:
+for key,name in [('study-data','study-data.json'),('county-data','county-data.json'),('superlatives-data','superlatives-data.json'),('traffic-data','traffic-data.json'),('toll-data','toll-data.json')]:
  match=re.search(r'<script[^>]*id="'+key+r'"[^>]*>(.*?)</script>',html,re.S)
  assert match and json.loads(match.group(1))==json.loads((root/'data'/name).read_text()), 'Embedded data mismatch: '+key
 with tempfile.TemporaryDirectory() as temporary:
@@ -48,6 +48,7 @@ with tempfile.TemporaryDirectory() as temporary:
   if 'application/json' in attrs or 'src=' in attrs:continue
   js=Path(temporary)/('script-'+str(index)+'.js');js.write_text(code)
   subprocess.run([node,'--check',str(js)],check=True)
+subprocess.run([__import__('sys').executable,str(root/'scripts/test_layers.py')],check=True)
 subprocess.run([node,str(root/'scripts/test_simple.js')],check=True)
 subprocess.run([node,str(root/'scripts/test_portraits.js')],check=True)
 subprocess.run([node,str(root/'scripts/test_family.js')],check=True)

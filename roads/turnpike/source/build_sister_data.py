@@ -86,5 +86,4 @@ categories=read('research/sister-ranking-categories.json')
 super_records=[dict(**r,counties=county['by_group'][r['group']]['counties'],primary_county=county['by_group'][r['group']]['primary'],metrics={'length_ft':r['length_ft'],'path_to_chord_ratio':metrics[str(r['fid'])]['path_to_chord_ratio']},footprint_box=[[r['source_xy'][0][0],r['source_xy'][0][1]]]) for r in recs]
 sup=dict(schema_version=1,records=super_records,categories=categories,group_names=study['group_names'],geometry_snapshot='retrieved 2026-11-30',traffic_year=None,sources={'geometry':base['meta']['service']})
 write('data/study-data.json',study);write('data/county-data.json',county);write('data/superlatives-data.json',sup)
-write('data/traffic-data.json',dict(schema_version=1,data_year=None,provenance={'available':False},coverage={'selected_paths':182,'matched_paths':0,'no_route_match':182,'no_positive_aadt':0},matches=[],mainline_segments=[]))
 print('Adapted all 182 drawings and 9,705 unchanged vertices to the shared reader schema.')
