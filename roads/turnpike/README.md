@@ -1,18 +1,18 @@
 # Turnpike Unfolded
 
-**[Open Turnpike Unfolded](https://sanchezbrent.github.io/turnpike-unfolded/)**
+**[Open Turnpike Unfolded](https://sanchezbrent.github.io/unfolded/turnpike/)**
 
 An interactive look at the New Jersey Turnpike through the shapes of its ramps
-and connecting roads. Find an exit, unfold its ramps, explore the Top 10s, or
+and connecting roads. Find an exit, unfold its ramps, explore the Top 5s, or
 adopt a favorite little road.
 
-A sister project to **[Parkway Unfolded](https://sanchezbrent.github.io/parkway-unfolded/)**.
+A sister project to **[Parkway Unfolded](https://sanchezbrent.github.io/unfolded/parkway/)**.
 
 ![Turnpike Unfolded](assets/branding/Turnpike_Unfolded_Wordmark.svg)
 
-[![Project checks](https://github.com/sanchezbrent/turnpike-unfolded/actions/workflows/check.yml/badge.svg)](https://github.com/sanchezbrent/turnpike-unfolded/actions/workflows/check.yml)
-[![Code security](https://github.com/sanchezbrent/turnpike-unfolded/actions/workflows/codeql.yml/badge.svg)](https://github.com/sanchezbrent/turnpike-unfolded/actions/workflows/codeql.yml)
-[![Pages deployment](https://github.com/sanchezbrent/turnpike-unfolded/actions/workflows/pages.yml/badge.svg)](https://github.com/sanchezbrent/turnpike-unfolded/actions/workflows/pages.yml)
+[![Project checks](https://github.com/sanchezbrent/unfolded/actions/workflows/check.yml/badge.svg)](https://github.com/sanchezbrent/unfolded/actions/workflows/check.yml)
+[![Code security](https://github.com/sanchezbrent/unfolded/actions/workflows/codeql.yml/badge.svg)](https://github.com/sanchezbrent/unfolded/actions/workflows/codeql.yml)
+[![Pages deployment](https://github.com/sanchezbrent/unfolded/actions/workflows/pages.yml/badge.svg)](https://github.com/sanchezbrent/unfolded/actions/workflows/pages.yml)
 
 ## Find your way around
 
@@ -44,13 +44,15 @@ external font or backend.
 - 182 selected drawings in 25 browsing groups, including both spurs and the
   Newark Bay Extension. Every original source vertex is retained, north up.
 - Exit unfolding, related-shape suggestions, two-ramp comparison, selectable
-  road details and three Top 10 categories.
+  road details and five Top 5 categories.
 - Browser-local adoptions, nicknames, My ramps, PNG ramp portraits, SVG shapes and adoption papers.
 - Editable source, inspectable data, provenance, checks and Pages deployment.
 
 The interface is adapted from Parkway’s current source modules, with the
-Turnpike’s own verified data and source notes. Traffic and toll controls remain
-unavailable until those layers are sourced.
+Turnpike’s own verified data and source notes. The traffic layer has 2024 FHWA
+estimates for 120 of 182 drawings; missing counts remain unavailable. The toll
+layer uses NJTA’s 2026 entry/exit tables for eight vehicle classes, with
+separate barrier rates and links to discount rules.
 
 ## Work on the project
 
@@ -75,7 +77,8 @@ construction change. All 9,705 original vertices of the 182 selected features
 are retained. The collection does not inventory every physical ramp or movement.
 
 Exit 6’s mainline connection, northern toll barriers, service areas and
-unassigned branches are outside this edition. The 16E–17 complex is grouped
+unassigned branches are outside the drawing collection. Toll schedules
+include additional entry and exit points beyond those drawings. The 16E–17 complex is grouped
 together. See [Data and methods](docs/DATA.md) and [provenance](research/provenance.json).
 
 ## Project safeguards
@@ -84,7 +87,7 @@ Checks rebuild the page, verify byte-for-byte reproducibility, compare every
 selected drawing with its complete source feature, check all coordinates and
 groups, and validate JavaScript syntax. Pull requests check without publishing.
 
-Pages publishes the checked `dist/` application from `main`. CodeQL scans
+The combined repository publishes the checked road pages from `_site/` on `main`. CodeQL scans
 JavaScript and Dependabot proposes reviewed workflow updates. Protections and
 security options are separate GitHub settings; files alone do not establish
 that they are enabled. No blanket reuse license has been selected.

@@ -171,7 +171,7 @@ function render(resetSelection=false){
  document.getElementById('superlatives').style.setProperty('--accent',state.theme==='dark'?c.night:c.color);document.getElementById('superlatives').style.setProperty('--soft',state.theme==='dark'?'#283e41':c.soft);
  $('categoryTitle').textContent=c.title;$('categoryIntro').textContent=c.intro;$('categoryIcon').innerHTML=icon(c.icon);$('categoryNote').textContent=c.note;
  document.querySelectorAll('#superlatives .category-button').forEach(b=>b.setAttribute('aria-current',String(b.dataset.category===c.id)));
- currentPool=makePool(c);currentTop=currentPool.slice(0,10);
+ currentPool=makePool(c);currentTop=currentPool.slice(0,5);
  if(resetSelection||!currentTop.some(x=>x.id===state.selected))state.selected=currentTop[0]?.id||null;
  const n=currentPool.length,grain=c.grain==='group'?'exit areas':'drawings',scope=[state.county==='all'?'All counties':state.county,state.kind==='all'?'entrances and exits':state.kind.toLowerCase()+'s'].join(' · ');
  $('scopeText').textContent=`${number(n)} ${grain} · ${scope}`;
@@ -186,7 +186,7 @@ function csvCell(s){return '"'+String(s??'').replace(/"/g,'""')+'"';}
 function exportCSV(){
  const c=getCategory(),unitNames={ft:'ft',radius:'ft',deg:'degrees',density:'degrees / 100 ft',ratio:'ratio',preciseRatio:'ratio',acres:'acres',paths:'road drawings',aadt:'vehicles/day'},rows=[['category','rank','interchange','selection_id','movement','road','counties','metric','value','unit','eligible_count','county_filter','movement_filter','geometry_snapshot','traffic_year']];
  currentTop.forEach(r=>rows.push([c.title,r.rank,r.number,r.id,r.movement,r.road,r.counties.join(' / '),c.metric,r.value,unitNames[c.unit],currentPool.length,state.county,state.kind,DATA.geometry_snapshot,c.id==='traffic'?2024:'']));
- save(`NJTP_Top_10_${esc(c.id)}_${state.county.replace(/\s/g,'_')}.csv`,rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'text/csv;charset=utf-8');
+ save(`NJTP_Top_5_${esc(c.id)}_${state.county.replace(/\s/g,'_')}.csv`,rows.map(r=>r.map(csvCell).join(',')).join('\r\n'),'text/csv;charset=utf-8');
 }
 function sourceDetailsPath(){
  const c=getCategory(),item=currentTop.find(x=>x.id===state.selected);if(!item)return;
@@ -272,7 +272,7 @@ function renderHero(animate=false){
  $('distributionTitle').textContent=c.id==='straightest'?`Extra distance among these ${currentTop.length} paths (%)`:`Across ${number(currentPool.length)} eligible ${item.plaza?'tariff entries':c.grain==='group'?'exit areas':'drawings'}`;
  $('openAtlasBtn').textContent=item.plaza?'Open toll details':c.grain==='group'?'Explore this exit':'Take a closer look';
 }
-function badge(item){const p=item.plaza||item.records.map(r=>GSPTolls.lookup(r.fid)).find(Boolean);return p?`<span class="super-toll-badge" role="img" aria-label="${esc('Tolled movement: '+p.name)}" title="${esc('Tolled movement · '+p.name)}">${icon('toll')}</span>`:'';}
+function badge(item){const p=item.plaza||item.records.map(r=>GSPTolls.lookup(r.fid)).find(Boolean);return p?`<span class="super-toll-badge" role="img" aria-label="${esc('Toll information: '+p.name)}" title="${esc('Toll information · '+p.name)}">${icon('toll')}</span>`:'';}
 function renderRankings(){
  const c=getCategory(),isGallery=state.view==='gallery',w=isGallery?190:100,h=isGallery?160:84;
  let common=null;if(state.scale==='same'&&c.grain!=='plaza')common=Math.min(...currentTop.map(r=>{const b=boundsOf(r);return Math.min((w-28)/Math.max(1e-9,b[2]-b[0]),(h-28)/Math.max(1e-9,b[3]-b[1]));}));
@@ -291,16 +291,16 @@ function render(resetSelection=false){
  $('categoryTitle').textContent=c.title;$('categoryIntro').textContent=c.intro;$('categoryIcon').innerHTML=icon(c.icon);$('categoryNote').textContent=c.note;
  root.querySelectorAll('.category-button').forEach(b=>{b.hidden=DATA.categories.find(x=>x.id===b.dataset.category).family!==family;b.setAttribute('aria-current',String(b.dataset.category===c.id));});
  root.querySelectorAll('[data-super-family]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.superFamily===family)));
- currentPool=makePool(c);currentTop=currentPool.slice(0,10);
+ currentPool=makePool(c);currentTop=currentPool.slice(0,5);
  if(resetSelection||!currentTop.some(x=>x.id===state.selected))state.selected=currentTop[0]?.id||null;
  const n=currentPool.length,grain=c.grain==='plaza'?'tariff entries':c.grain==='group'?'exit areas':'drawings';
- $('scopeText').textContent=`${number(n)} ${grain} · ${state.county==='all'?'Full Turnpike':state.county+' County'}${c.grain==='plaza'?'':' · '+(state.kind==='all'?'entrances and exits':state.kind.toLowerCase()+'s')}`;
+ $('scopeText').textContent=`${number(n)} ${grain}${c.family==='traffic'?' with traffic estimates':''} · ${state.county==='all'?'Full Turnpike':state.county+' County'}${c.grain==='plaza'?'':' · '+(state.kind==='all'?'entrances and exits':state.kind.toLowerCase()+'s')}`;
  $('rankingDirection').textContent=c.ascending?'Lowest first':'Highest first';
  $('kindFilter').value=state.kind;$('kindFilter').closest('label').hidden=c.grain==='plaza';$('scaleSelect').value=state.scale;$('scaleSelect').closest('label').hidden=c.grain==='plaza';$('resetFilters').hidden=state.kind==='all'&&!atlasState.section;
  $('detailBtn').hidden=c.grain==='plaza';root.querySelector('.rail-note').textContent=c.grain==='plaza'?'Rates: NJTA 2026 schedules. Map locations are approximate.':'Road shapes keep their proportions. North stays up.';
 
  $('emptyState').hidden=!!n;$('resultsBody').hidden=!n;
- $('emptyState').querySelector('h3').textContent='No drawings compared here.';
+ $('emptyState').querySelector('h3').textContent=c.family==='traffic'?'No traffic estimates here.':'No drawings compared here.';
  $('emptyState').querySelector('p').textContent='Try another stretch of road or choose entrances and exits.';
  $('emptyReset').hidden=false;
  if(n){renderHero(false);renderRankings();}else $('rankings').replaceChildren();
@@ -309,11 +309,11 @@ function render(resetSelection=false){
 function resetFilters(){state.kind='all';changeArea('');render(true);}
 function sourceDetails(){const item=currentTop.find(x=>x.id===state.selected);if(item?.plaza)GSPTolls.openPlaza(item.plaza.id);else sourceDetailsPath();}
 function methods(){
- $('methodContent').innerHTML=`<p>These rankings compare the drawings included here. Some show a full ramp; others show a fork or one part of a longer connection.</p><p>Drawings are enlarged to fit. Choose “Same scale” to compare their sizes. Matching values share a rank; the first 10 results are shown.</p><p>Traffic is an average number of vehicles a day in 2024. Missing estimates are left out.</p><h3>What each category means</h3>${DATA.categories.map(c=>`<details><summary>${esc(c.title)}</summary><p>${esc(c.definition)}</p><p>${esc(c.note)}</p></details>`).join('')}`;
+ $('methodContent').innerHTML=`<p>These rankings compare the drawings included here. Some show a full ramp; others show a fork or one part of a longer connection.</p><p>Drawings are enlarged to fit. Choose “Same scale” to compare their sizes. Matching values share a rank; the first 5 results are shown.</p><p>Traffic is an average number of vehicles a day in 2024. Missing estimates are left out.</p><h3>What each category means</h3>${DATA.categories.map(c=>`<details><summary>${esc(c.title)}</summary><p>${esc(c.definition)}</p><p>${esc(c.note)}</p></details>`).join('')}`;
  $('methodDialog').showModal();
 }
 
-function exportCSV(){const c=getCategory(),q=csvCell,rows=[['category','rank','exit','road','movement','counties','value','unit','drawings_compared','stretch_of_road','year']];for(const r of currentTop)rows.push([c.title,r.rank,r.number,r.road,r.movement,r.counties.join(' / '),c.id==='straightest'?(r.value-1)*100:r.value,c.id==='straightest'?'percent extra distance':c.unit,currentPool.length,state.county,c.family==='traffic'?2024:2025]);save('NJTP_Top_10_'+c.id+'.csv','\ufeff'+rows.map(r=>r.map(q).join(',')).join('\r\n'),'text/csv;charset=utf-8');}
+function exportCSV(){const c=getCategory(),q=csvCell,rows=[['category','rank','exit','road','movement','counties','value','unit','drawings_compared','stretch_of_road','year']];for(const r of currentTop)rows.push([c.title,r.rank,r.number,r.road,r.movement,r.counties.join(' / '),c.id==='straightest'?(r.value-1)*100:r.value,c.id==='straightest'?'percent extra distance':c.unit,currentPool.length,state.county,c.family==='traffic'?2024:DATA.geometry_snapshot]);save('NJTP_Top_5_'+c.id+'.csv','\ufeff'+rows.map(r=>r.map(q).join(',')).join('\r\n'),'text/csv;charset=utf-8');}
 
 $('openAtlasBtn').addEventListener('click',()=>{const item=currentTop.find(x=>x.id===state.selected);if(!item)return;if(item.plaza)GSPTolls.openPlaza(item.plaza.id);else if(getCategory().grain==='group')openOverviewGroup(item.group);else openDetail(Number(item.id),currentTop.map(x=>Number(x.id)));});
 document.querySelectorAll('#superlatives [data-super-family]').forEach(b=>b.addEventListener('click',()=>{family=b.dataset.superFamily;state.category=DATA.categories.find(c=>c.family===family).id;render(true);}));

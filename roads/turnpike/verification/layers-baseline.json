@@ -1,0 +1,23 @@
+{
+  "reviewed": "2026-12-14",
+  "files": {
+    "research/traffic-hpms-2024.json": "c50b95ba22ee9a54ae536b76d25926efb95bc23d8fe00364cabdfd99550957d6",
+    "research/tolls-2026-tables.json": "f79d946fc6939605717c4ab6d86a26092d677bcc3148d9f8ccd9ec3840c0f526",
+    "research/tolls-2026-class1.pdf": "7b09e97e9ed6730b70adf5a288820cf9d785420526dd1f022e491ecd30824e11",
+    "research/tolls-2026-class2.pdf": "473da88364bca0f391b4bff8332cd937e4868f1d66bd3f8075bb61ee96a6988d",
+    "research/tolls-2026-class3.pdf": "0abf2a1b154a02643e86a9e2689734a9d00147dee06e6a1a2f6df76b96809dbc",
+    "research/tolls-2026-class4.pdf": "bee1d1c6a8d7a0abbc87e7c5e575651fe682a68969a2371ee5b9d6cf57d86153",
+    "research/tolls-2026-class5.pdf": "acfd75eee9865f7f56a0fc70a996ab2a7d71b706cb6d35acecb6ecfccfcb4660",
+    "research/tolls-2026-class6.pdf": "c7aa565c753b8d2a0a7f9ce4b96a1baadda2f1536c52bc7726e3bc57c2da3e4f",
+    "research/tolls-2026-classb2.pdf": "e57924e2453d2486011b9330c640b562e6f0d3f3dad5b4d6c37283882b5f165d",
+    "research/tolls-2026-classb3.pdf": "4933b1f6279c9826d707d9ab83709105d5da8cb69e042969320d32095ff90e4e"
+  },
+  "traffic_coverage": {
+    "selected_paths": 182,
+    "matched_paths": 120,
+    "no_route_match": 28,
+    "no_positive_aadt": 34
+  },
+  "toll_profiles": 8,
+  "toll_stops": 30
+}
